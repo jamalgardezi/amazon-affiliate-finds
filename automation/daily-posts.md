@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-11-28 (UTC)
-Selected ASIN: 1368021425
+Generated: 2026-11-29 (UTC)
+Selected ASIN: 1423654188
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Gravity Falls: Lost Legends: 4 All-New Adventures!
+🛍️ Amazon find: At Home: Evocative & Art-Forward Interiors
 
 Category: Book
-View product: https://www.amazon.com/dp/1368021425?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1423654188?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Gravity Falls: Lost Legends: 4 All-New Adventures!
+Today's Amazon find: At Home: Evocative & Art-Forward Interiors
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1368021425?tag=gadgetguy512-20
+https://www.amazon.com/dp/1423654188?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
