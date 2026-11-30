@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-11-29 (UTC)
-Selected ASIN: 1423654188
+Generated: 2026-11-30 (UTC)
+Selected ASIN: 1426216904
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: At Home: Evocative & Art-Forward Interiors
+🛍️ Amazon find: 50 States, 5,000 Ideas: Where to Go, When to Go, What to See, What to Do
 
 Category: Book
-View product: https://www.amazon.com/dp/1423654188?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1426216904?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: At Home: Evocative & Art-Forward Interiors
+Today's Amazon find: 50 States, 5,000 Ideas: Where to Go, When to Go, What to See, What to Do
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1423654188?tag=gadgetguy512-20
+https://www.amazon.com/dp/1426216904?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
