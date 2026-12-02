@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-11-30 (UTC)
-Selected ASIN: 1426216904
+Generated: 2026-12-02 (UTC)
+Selected ASIN: 1441317996
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: 50 States, 5,000 Ideas: Where to Go, When to Go, What to See, What to Do
+🛍️ Amazon find: I'm Dead, Now What? Planner - Important Information about My Belongings, Business…
 
 Category: Book
-View product: https://www.amazon.com/dp/1426216904?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1441317996?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: 50 States, 5,000 Ideas: Where to Go, When to Go, What to See, What to Do
+Today's Amazon find: I'm Dead, Now What? Planner - Important Information about My Belongings, Business Affairs, and Wishes
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1426216904?tag=gadgetguy512-20
+https://www.amazon.com/dp/1441317996?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
