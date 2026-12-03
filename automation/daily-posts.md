@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-02 (UTC)
-Selected ASIN: 1441317996
+Generated: 2026-12-03 (UTC)
+Selected ASIN: 1446313441
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: I'm Dead, Now What? Planner - Important Information about My Belongings, Business…
+🛍️ Amazon find: The Doodle Knit Directory: 200 mix & match motifs and patterns for knitted accessorie
 
 Category: Book
-View product: https://www.amazon.com/dp/1441317996?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1446313441?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: I'm Dead, Now What? Planner - Important Information about My Belongings, Business Affairs, and Wishes
+Today's Amazon find: The Doodle Knit Directory: 200 mix & match motifs and patterns for knitted accessorie
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1441317996?tag=gadgetguy512-20
+https://www.amazon.com/dp/1446313441?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
