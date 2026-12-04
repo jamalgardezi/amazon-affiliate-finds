@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-03 (UTC)
-Selected ASIN: 1446313441
+Generated: 2026-12-04 (UTC)
+Selected ASIN: 1450845800
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: The Doodle Knit Directory: 200 mix & match motifs and patterns for knitted accessorie
+🛍️ Amazon find: The Book of Unusual Knowledge
 
 Category: Book
-View product: https://www.amazon.com/dp/1446313441?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1450845800?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: The Doodle Knit Directory: 200 mix & match motifs and patterns for knitted accessorie
+Today's Amazon find: The Book of Unusual Knowledge
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1446313441?tag=gadgetguy512-20
+https://www.amazon.com/dp/1450845800?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
