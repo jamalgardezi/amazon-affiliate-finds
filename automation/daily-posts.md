@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-04 (UTC)
-Selected ASIN: 1450845800
+Generated: 2026-12-05 (UTC)
+Selected ASIN: 1452172897
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: The Book of Unusual Knowledge
+🛍️ Amazon find: Floret Farm's A Year in Flowers: Designing Gorgeous Arrangements for Every Season
 
 Category: Book
-View product: https://www.amazon.com/dp/1450845800?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1452172897?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: The Book of Unusual Knowledge
+Today's Amazon find: Floret Farm's A Year in Flowers: Designing Gorgeous Arrangements for Every Season
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1450845800?tag=gadgetguy512-20
+https://www.amazon.com/dp/1452172897?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
