@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-05 (UTC)
-Selected ASIN: 1452172897
+Generated: 2026-12-06 (UTC)
+Selected ASIN: 1452174792
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Floret Farm's A Year in Flowers: Designing Gorgeous Arrangements for Every Season
+🛍️ Amazon find: Canvas One Line a Day: A Five-Year Memory Book (Yearly Memory Journal and Diary, Natural…
 
 Category: Book
-View product: https://www.amazon.com/dp/1452172897?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1452174792?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Floret Farm's A Year in Flowers: Designing Gorgeous Arrangements for Every Season
+Today's Amazon find: Canvas One Line a Day: A Five-Year Memory Book (Yearly Memory Journal and Diary, Natural Canvas Cover)
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1452172897?tag=gadgetguy512-20
+https://www.amazon.com/dp/1452174792?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
