@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-07 (UTC)
-Selected ASIN: 146543805X
+Generated: 2026-12-08 (UTC)
+Selected ASIN: 1465481761
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Cars, Trains, Ships, and Planes: A Visual Encyclopedia of Every Vehicle (DK Our World in…
+🛍️ Amazon find: Knowledge Encyclopedia Dinosaur!: Over 60 Prehistoric Creatures as You've Never Seen…
 
 Category: Book
-View product: https://www.amazon.com/dp/146543805X?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1465481761?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Cars, Trains, Ships, and Planes: A Visual Encyclopedia of Every Vehicle (DK Our World in Pictures)
+Today's Amazon find: Knowledge Encyclopedia Dinosaur!: Over 60 Prehistoric Creatures as You've Never Seen Them Before
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/146543805X?tag=gadgetguy512-20
+https://www.amazon.com/dp/1465481761?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
