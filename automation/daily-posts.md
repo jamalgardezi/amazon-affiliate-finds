@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-08 (UTC)
-Selected ASIN: 1465481761
+Generated: 2026-12-09 (UTC)
+Selected ASIN: 149267124X
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Knowledge Encyclopedia Dinosaur!: Over 60 Prehistoric Creatures as You've Never Seen…
+🛍️ Amazon find: 8 Little Planets: A Solar System Book for Kids with Unique Planet Cutouts
 
 Category: Book
-View product: https://www.amazon.com/dp/1465481761?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/149267124X?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Knowledge Encyclopedia Dinosaur!: Over 60 Prehistoric Creatures as You've Never Seen Them Before
+Today's Amazon find: 8 Little Planets: A Solar System Book for Kids with Unique Planet Cutouts
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1465481761?tag=gadgetguy512-20
+https://www.amazon.com/dp/149267124X?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
