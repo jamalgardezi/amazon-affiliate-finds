@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-09 (UTC)
-Selected ASIN: 149267124X
+Generated: 2026-12-11 (UTC)
+Selected ASIN: 1503700380
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: 8 Little Planets: A Solar System Book for Kids with Unique Planet Cutouts
+🛍️ Amazon find: Disney Frozen Elsa, Anna, Olaf, and More! - Me Reader Electronic Reader and 8-Sound Book…
 
 Category: Book
-View product: https://www.amazon.com/dp/149267124X?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1503700380?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: 8 Little Planets: A Solar System Book for Kids with Unique Planet Cutouts
+Today's Amazon find: Disney Frozen Elsa, Anna, Olaf, and More! - Me Reader Electronic Reader and 8-Sound Book Library – Great Alternative to Toys for Christmas - PI Kids
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/149267124X?tag=gadgetguy512-20
+https://www.amazon.com/dp/1503700380?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
