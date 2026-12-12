@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
 Generated: 2026-12-12 (UTC)
-Selected ASIN: 1503705250
+Selected ASIN: 1506732984
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Paw Patrol - I'm Ready To Read with Chase Sound Book - Play-a-Sound - PI Kids
+🛍️ Amazon find: The Art of Dragon Age: The Veilguard (Deluxe Edition)
 
 Category: Book
-View product: https://www.amazon.com/dp/1503705250?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1506732984?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Paw Patrol - I'm Ready To Read with Chase Sound Book - Play-a-Sound - PI Kids
+Today's Amazon find: The Art of Dragon Age: The Veilguard (Deluxe Edition)
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1503705250?tag=gadgetguy512-20
+https://www.amazon.com/dp/1506732984?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
