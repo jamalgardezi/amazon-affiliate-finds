@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-17 (UTC)
-Selected ASIN: 1524853852
+Generated: 2026-12-18 (UTC)
+Selected ASIN: 1524889172
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Diary of an 8-Bit Warrior Diamond Box Set
+🛍️ Amazon find: Thomas Kinkade Studios 2025 Deluxe Wall Calendar
 
 Category: Book
-View product: https://www.amazon.com/dp/1524853852?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1524889172?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Diary of an 8-Bit Warrior Diamond Box Set
+Today's Amazon find: Thomas Kinkade Studios 2025 Deluxe Wall Calendar
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1524853852?tag=gadgetguy512-20
+https://www.amazon.com/dp/1524889172?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
