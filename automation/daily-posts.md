@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-19 (UTC)
-Selected ASIN: 153442850X
+Generated: 2026-12-20 (UTC)
+Selected ASIN: 1534429085
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Keeper of the Lost Cities Collection Books 1-5 (Boxed Set): Keeper of the Lost Cities;…
+🛍️ Amazon find: The Adventures of Sophie Mouse Collection (Boxed Set): A New Friend; The Emerald…
 
 Category: Book
-View product: https://www.amazon.com/dp/153442850X?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1534429085?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Keeper of the Lost Cities Collection Books 1-5 (Boxed Set): Keeper of the Lost Cities; Exile; Everblaze; Neverseen; Lodestar
+Today's Amazon find: The Adventures of Sophie Mouse Collection (Boxed Set): A New Friend; The Emerald Berries; Forget-Me-Not Lake; Looking for Winston
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/153442850X?tag=gadgetguy512-20
+https://www.amazon.com/dp/1534429085?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
