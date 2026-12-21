@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-20 (UTC)
-Selected ASIN: 1534429085
+Generated: 2026-12-21 (UTC)
+Selected ASIN: 1534496661
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: The Adventures of Sophie Mouse Collection (Boxed Set): A New Friend; The Emerald…
+🛍️ Amazon find: The Spy School vs. SPYDER Paperback Collection (Boxed Set): Spy School; Spy Camp; Evil…
 
 Category: Book
-View product: https://www.amazon.com/dp/1534429085?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1534496661?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: The Adventures of Sophie Mouse Collection (Boxed Set): A New Friend; The Emerald Berries; Forget-Me-Not Lake; Looking for Winston
+Today's Amazon find: The Spy School vs. SPYDER Paperback Collection (Boxed Set): Spy School; Spy Camp; Evil Spy School; Spy Ski School; Spy School Secret Service; Spy School Goes South; Spy School British Invasion
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1534429085?tag=gadgetguy512-20
+https://www.amazon.com/dp/1534496661?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
