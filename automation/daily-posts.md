@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-22 (UTC)
-Selected ASIN: 1536215112
+Generated: 2026-12-23 (UTC)
+Selected ASIN: 1546154418
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Where’s Waldo? The Ultimate Waldo Watcher Collection: (A Box Set of 7 Hidden Object…
+🛍️ Amazon find: Harry Potter and the Goblet of Fire (Harry Potter, Book 4) (Interactive Illustrated…
 
 Category: Book
-View product: https://www.amazon.com/dp/1536215112?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1546154418?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Where’s Waldo? The Ultimate Waldo Watcher Collection: (A Box Set of 7 Hidden Object Activity Books, Packed with Search & Find Puzzle Adventures - a Perfect Gift & Travel Companion for All Ages)
+Today's Amazon find: Harry Potter and the Goblet of Fire (Harry Potter, Book 4) (Interactive Illustrated Edition)
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1536215112?tag=gadgetguy512-20
+https://www.amazon.com/dp/1546154418?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
