@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-23 (UTC)
-Selected ASIN: 1546154418
+Generated: 2026-12-24 (UTC)
+Selected ASIN: 1571988459
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Harry Potter and the Goblet of Fire (Harry Potter, Book 4) (Interactive Illustrated…
+🛍️ Amazon find: The Old Farmer's Almanac Vegetable Gardener’s Handbook
 
 Category: Book
-View product: https://www.amazon.com/dp/1546154418?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1571988459?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Harry Potter and the Goblet of Fire (Harry Potter, Book 4) (Interactive Illustrated Edition)
+Today's Amazon find: The Old Farmer's Almanac Vegetable Gardener’s Handbook
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1546154418?tag=gadgetguy512-20
+https://www.amazon.com/dp/1571988459?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
