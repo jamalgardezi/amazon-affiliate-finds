@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-24 (UTC)
-Selected ASIN: 1571988459
+Generated: 2026-12-25 (UTC)
+Selected ASIN: 1579657141
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: The Old Farmer's Almanac Vegetable Gardener’s Handbook
+🛍️ Amazon find: A Man & His Watch: Iconic Watches and Stories from the Men Who Wore Them
 
 Category: Book
-View product: https://www.amazon.com/dp/1571988459?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1579657141?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: The Old Farmer's Almanac Vegetable Gardener’s Handbook
+Today's Amazon find: A Man & His Watch: Iconic Watches and Stories from the Men Who Wore Them
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1571988459?tag=gadgetguy512-20
+https://www.amazon.com/dp/1579657141?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
