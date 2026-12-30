@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-29 (UTC)
-Selected ASIN: 1623157900
+Generated: 2026-12-30 (UTC)
+Selected ASIN: 1629797626
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Potty Training in 3 Days: The Step-by-Step Plan for a Clean Break from Dirty Diapers
+🛍️ Amazon find: Preschool Big Fun Workbook: 256-Page Preschool Learning and Activity Workbook Full of…
 
 Category: Book
-View product: https://www.amazon.com/dp/1623157900?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1629797626?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Potty Training in 3 Days: The Step-by-Step Plan for a Clean Break from Dirty Diapers
+Today's Amazon find: Preschool Big Fun Workbook: 256-Page Preschool Learning and Activity Workbook Full of Preschool Math, Writing Practice, Shapes Practice, Puzzles and More
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1623157900?tag=gadgetguy512-20
+https://www.amazon.com/dp/1629797626?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
