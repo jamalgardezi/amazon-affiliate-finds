@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-30 (UTC)
-Selected ASIN: 1629797626
+Generated: 2026-12-31 (UTC)
+Selected ASIN: 1639384782
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Preschool Big Fun Workbook: 256-Page Preschool Learning and Activity Workbook Full of…
+🛍️ Amazon find: Brain Games - Sticker by Number: Enchanted Garden (24 Images to Sticker): Includes 2…
 
 Category: Book
-View product: https://www.amazon.com/dp/1629797626?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1639384782?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Preschool Big Fun Workbook: 256-Page Preschool Learning and Activity Workbook Full of Preschool Math, Writing Practice, Shapes Practice, Puzzles and More
+Today's Amazon find: Brain Games - Sticker by Number: Enchanted Garden (24 Images to Sticker): Includes 2 Foil Sticker Sheets to Complete Each Image!
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1629797626?tag=gadgetguy512-20
+https://www.amazon.com/dp/1639384782?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
