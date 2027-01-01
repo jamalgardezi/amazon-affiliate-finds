@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2026-12-31 (UTC)
-Selected ASIN: 1639384782
+Generated: 2027-01-01 (UTC)
+Selected ASIN: 1645170004
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Brain Games - Sticker by Number: Enchanted Garden (24 Images to Sticker): Includes 2…
+🛍️ Amazon find: Jane Austen Boxed Set (Word Cloud Classics)
 
 Category: Book
-View product: https://www.amazon.com/dp/1639384782?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1645170004?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Brain Games - Sticker by Number: Enchanted Garden (24 Images to Sticker): Includes 2 Foil Sticker Sheets to Complete Each Image!
+Today's Amazon find: Jane Austen Boxed Set (Word Cloud Classics)
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1639384782?tag=gadgetguy512-20
+https://www.amazon.com/dp/1645170004?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
