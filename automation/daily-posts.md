@@ -1,25 +1,25 @@
 # Gardezi Finds — Daily promotional drafts
 
-Generated: 2027-01-01 (UTC)
-Selected ASIN: 1645170004
+Generated: 2027-01-02 (UTC)
+Selected ASIN: 1646040473
 Source: Existing `products.js` catalog (no live Amazon checks)
 
 ## X / Twitter draft
 
-🛍️ Amazon find: Jane Austen Boxed Set (Word Cloud Classics)
+🛍️ Amazon find: The I Love Trader Joe's Cookbook: 10th Anniversary Edition: 150 Delicious Recipes Using…
 
 Category: Book
-View product: https://www.amazon.com/dp/1645170004?tag=gadgetguy512-20
+View product: https://www.amazon.com/dp/1646040473?tag=gadgetguy512-20
 
 #AmazonFinds
 
 ## Facebook / Threads draft
 
-Today's Amazon find: Jane Austen Boxed Set (Word Cloud Classics)
+Today's Amazon find: The I Love Trader Joe's Cookbook: 10th Anniversary Edition: 150 Delicious Recipes Using Favorite Ingredients from the Greatest Grocery Store in the World (Unofficial Trader Joe's Cookbooks)
 
 Category: Book
 Explore the product and verify current details, availability and pricing on Amazon:
-https://www.amazon.com/dp/1645170004?tag=gadgetguy512-20
+https://www.amazon.com/dp/1646040473?tag=gadgetguy512-20
 
 More curated finds: https://jamalgardezi.github.io/amazon-affiliate-finds/
 
